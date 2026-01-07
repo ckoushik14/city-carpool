@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+
+/* ===============================
+   MAP BACKGROUND
+================================ */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+
+  /* MAP IMAGE BACKGROUND */
+  background-image: url("map-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* DARK OVERLAY (IMPORTANT for readability) */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 0;
+}
+
+/* ===============================
+   CONTAINER
+================================ */
+.container {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ===============================
+   CARD UI
+================================ */
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+/* ===============================
+   TEXT
+================================ */
+h1 {
+  margin-bottom: 10px;
+  color: #222;
+}
+
+p {
+  color: #555;
+  font-size: 14px;
+}
+
+/* ===============================
+   INPUTS
+================================ */
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+}
+
+/* ===============================
+   BUTTON
+================================ */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #00b09b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #019875;
+}
+
+/* ===============================
+   LINKS
+================================ */
+.link {
+  margin-top: 15px;
+  display: inline-block;
+  color: #00b09b;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* ===============================
+   LOCATION SUGGESTIONS
+================================ */
+.suggestions {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  max-height: 150px;
+  overflow-y: auto;
+  text-align: left;
+  margin-top: -8px;
+}
+
+.suggestions div {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.suggestions div:hover {
+  background: #f0f0f0;
+}
+        

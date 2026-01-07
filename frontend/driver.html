@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Driver - Create Ride</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="card">
+      <h1>Create Ride</h1>
+      <p>Enter ride details</p>
+
+      <input type="text" id="from" placeholder="From Area">
+      <input type="text" id="to" placeholder="To Area">
+
+      <select id="vehicle">
+        <option value="">Select Vehicle</option>
+        <option value="Bike">Bike</option>
+        <option value="Car">Car</option>
+      </select>
+
+      <input type="time" id="time">
+      <input type="number" id="price" placeholder="Price per seat">
+
+      <button onclick="createRide()">Create Ride</button>
+
+      <a class="link" href="index.html">⬅ Back to Home</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
